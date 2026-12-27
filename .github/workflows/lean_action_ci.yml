@@ -18,4 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: leanprover/lean-action@v1
+      - uses: pierotofy/set-swap-space@master
+        with:
+          swap-size-gb: 10
       - uses: leanprover-community/docgen-action@v1
